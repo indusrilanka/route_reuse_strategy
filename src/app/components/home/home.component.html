@@ -1,0 +1,13 @@
+<h1>Home</h1>
+
+<div class="orders-container">
+	<div class="order-info">
+		<span class="order-label">Total Orders:</span>
+		<span class="order-count">{{ orderService.orderCount }}</span>
+	</div>
+	<div class="order-info">
+		<span class="order-label">Previous Order Count:</span>
+		<span class="order-count">{{ orderService.previousOrderCount }}</span>
+	</div>
+	<button class="fetch-btn" (click)="fetchOrders()">Fetch New Orders</button>
+</div>

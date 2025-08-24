@@ -1,0 +1,62 @@
+/* ...existing code... */
+h1 { color: #2e7d32; }
+p { font-size: 1.2em; }
+
+.orders-container {
+	margin-top: 2rem;
+	padding: 1.5rem;
+	background: #f9fbe7;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(46, 125, 50, 0.08);
+	max-width: 400px;
+}
+.reuse-toggle {
+	margin-bottom: 1.5rem;
+	padding: 1rem;
+	background: #e3f2fd;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	max-width: 400px;
+}
+.reuse-toggle label {
+	font-weight: 500;
+	color: #1565c0;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+.toggle-status {
+	font-size: 1em;
+	color: #2e7d32;
+	font-weight: bold;
+}
+.order-info {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 1rem;
+}
+.order-label {
+	font-weight: 500;
+	color: #1565c0;
+}
+.order-count {
+	font-size: 1.3em;
+	color: #2e7d32;
+	font-weight: bold;
+}
+.fetch-btn {
+	background: #2e7d32;
+	color: #fff;
+	border: none;
+	padding: 0.6rem 1.2rem;
+	border-radius: 6px;
+	font-size: 1em;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+.fetch-btn:hover {
+	background: #1565c0;
+}
